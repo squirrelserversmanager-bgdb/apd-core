@@ -1,0 +1,33 @@
+---
+title: "The Board Game Database"
+homepage: https://docs.theboardgamedb.com/
+category: Entertainment
+description: An open catalog of board games read through a free REST API (JSON, no key needed to read): each game's players, play time, complexity, designers, artists, publishers, editions, awards and rules summaries, with names in 7 languages (English, French, German, Spanish, Italian, Portuguese, Japanese). An OpenAPI description is published, and an MCP server lets AI assistants query the same catalog. Reads without a key are capped per week.
+version:
+keywords: board games, tabletop games, game designers, publishers, awards, rules, editions, api, json, multilingual
+image:
+temporal:
+spatial: Worldwide
+access_level: public
+copyrights: The Board Game Database; data and texts under CC BY-NC 4.0 (see the terms).
+accrual_periodicity: daily
+specification: https://api.theboardgamedb.com/v1/openapi.json
+data_quality: false
+data_dictionary: https://docs.theboardgamedb.com/
+language: en
+license: CC BY-NC 4.0
+publisher:
+  - name: The Board Game Database
+    web: https://theboardgamedb.com/
+organization:
+  - name: The Board Game Database
+    web: https://theboardgamedb.com/
+issued_time:
+sources:
+  - name: REST API (JSON)
+    access_url: https://api.theboardgamedb.com/v1/games
+  - name: OpenAPI description
+    access_url: https://api.theboardgamedb.com/v1/openapi.json
+references:
+  - title: API terms and licence
+    reference: https://theboardgamedb.com/api-terms
